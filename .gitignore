@@ -1,0 +1,21 @@
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.backup
+*.old
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
+*.secret
